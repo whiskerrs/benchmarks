@@ -207,7 +207,7 @@ def journey_trial(a, trial):
     finally:
         if recorder.poll() is None:
             recorder.send_signal(signal.SIGINT)
-        recorder.wait(timeout=600)
+        recorder.wait(timeout=1800)
         trace_log.close()
     if "SHOPBENCH_RUNNER begin launch" not in run(["python3", ROOT / "tools" / "extract.py", "--marks", trial / "journey.trace"]):
         raise RuntimeError(f"{trial / 'journey.trace'} has no runner phase marks")

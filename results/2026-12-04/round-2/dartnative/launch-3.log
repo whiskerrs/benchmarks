@@ -1,0 +1,11 @@
+Starting recording with the App Launch template and os_log Instrument. Launching process: dev.whiskerrs.shopbench.dartnative. Time limit: 10.0 s
+Ctrl-C to stop the recording
+Reached specified time limit, ending recording...
+Recording completed. Saving output file...
+Output file saved as: launch-3.trace
+Timeline modification failed -- dylibs overlap by 0x164000:
+    0x105174000-0x105188000 [0x14000] (579094901649-9223372036854775807) /private/preboot/Cryptexes/OS/usr/lib/libobjc-trampolines.dylib
+    0x1050bc000-0x105220000 [0x164000] (0-9223372036854775807) /usr/lib/dyld
+Run issues were detected (trace is still ready to be viewed):
+* [Warning] Warning while binding 'time-sample' table: requested sampling period (1000000ns) differs from configured (5000000ns)
+

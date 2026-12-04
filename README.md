@@ -1,6 +1,6 @@
 # Shop app benchmark
 
-The same Shopify storefront app, built by an AI from one identical prompt with each of React Native, Flutter, Whisker, Native Shell, NativeScript, and Exact, then measured on a physical iPhone. UIKit, SwiftUI, NativePHP, and DartNative were added two days later, some with a prompt variant (`prompt/frameworks.md`); DartNative was built but not measured (`results/2026-11-13/README.md`). Whisker and NativeScript were re-measured on 2026-11-14 after a framework update, NativeScript also with a hand change to the app (`results/2026-11-14/README.md`). NitroUI was added on 2026-12-03, also with a hand change to the app (`results/2026-12-03/README.md`).
+The same Shopify storefront app, built by an AI from one identical prompt with each of React Native, Flutter, Whisker, Native Shell, NativeScript, and Exact, then measured on a physical iPhone. UIKit, SwiftUI, NativePHP, and DartNative were added two days later, some with a prompt variant (`prompt/frameworks.md`); DartNative was built but not measured (`results/2026-11-13/README.md`). Whisker and NativeScript were re-measured on 2026-11-14 after a framework update, NativeScript also with a hand change to the app (`results/2026-11-14/README.md`). NitroUI was added on 2026-12-03, also with a hand change to the app (`results/2026-12-03/README.md`). On 2026-12-04 DartNative was measured with an app written by the DartNative team, which replaced the AI's build (`results/2026-12-04/README.md`).
 
 | Directory | Contents |
 |---|---|

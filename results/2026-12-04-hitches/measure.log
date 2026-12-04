@@ -1,0 +1,48 @@
+13:53:30 round 1: dartnative
+{"app": "/Users/itome/shopbench-runs/dartnative/build/ios-device/Build/Products/Release-iphoneos/Runner.app", "app_bytes": 12717624}
+prepared dev.whiskerrs.shopbench.dartnative
+13:53:51 dartnative: settling 180 s
+13:56:51 dartnative: journey hitches × 3
+journey hitches hitches-1: 90 requests, 3797998 bytes
+journey hitches hitches-2: 9 requests, 70569 bytes
+journey hitches hitches-3: 9 requests, 70569 bytes
+14:20:40 dartnative: extracting
+Traceback (most recent call last):
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/extract.py", line 287, in <module>
+    main()
+    ~~~~^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/extract.py", line 259, in main
+    print(json.dumps(extract(a.dir)["summary"], indent=2))
+                     ~~~~~~~^^^^^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/extract.py", line 234, in extract
+    m = fn(t)
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/extract.py", line 153, in journey_hitches
+    for r in table(trace, "hitches")
+             ~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/extract.py", line 26, in table
+    subprocess.run(
+    ~~~~~~~~~~~~~~^
+        ["xcrun", "xctrace", "export", "--input", str(trace), "--output", f.name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         "--xpath", f'/trace-toc/run[@number="1"]/data/table[@schema="{schema}"]'],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        check=True, capture_output=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['xcrun', 'xctrace', 'export', '--input', 'results/2026-12-04-hitches/round-1/dartnative/hitches-3/journey.trace', '--output', '/var/folders/zb/1m3_cb_x6js16w5z3j43bwk40000gn/T/tmp9azxdojf.xml', '--xpath', '/trace-toc/run[@number="1"]/data/table[@schema="hitches"]']' returned non-zero exit status 10.
+Traceback (most recent call last):
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 103, in main
+    subprocess.run([sys.executable, str(ROOT / "tools" / "extract.py"), str(dest)], check=True, stdout=subprocess.DEVNULL)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/opt/homebrew/opt/python@3.14/bin/python3.14', '/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/extract.py', 'results/2026-12-04-hitches/round-1/dartnative']' returned non-zero exit status 1.
+driver exit 1

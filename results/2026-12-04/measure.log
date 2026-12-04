@@ -1,0 +1,53 @@
+09:55:02 round 1: dartnative
+{"app": "/Users/itome/shopbench-runs/dartnative/build/ios-device/Build/Products/Release-iphoneos/Runner.app", "app_bytes": 12717624}
+prepared dev.whiskerrs.shopbench.dartnative
+09:55:25 dartnative: settling 180 s
+09:58:25 dartnative: launch × 10
+launch 0/10: launch-warmup.trace
+launch 1/10: launch-1.trace
+launch 2/10: launch-2.trace
+launch 3/10: launch-3.trace
+launch 4/10: launch-4.trace
+launch 5/10: launch-5.trace
+launch 6: attempt 1 failed, retrying: Command '['xcrun', 'xctrace', 'record', '--device', '<device-udid>', '--template', 'App Launch', '--instrument', 'os_log', '--time-limit', '10s', '--env', 'SHOP_API_URL=http://192.168.11.4
+launch 6/10: launch-6.trace
+launch 7/10: launch-7.trace
+launch 8/10: launch-8.trace
+launch 9/10: launch-9.trace
+launch 10/10: launch-10.trace
+10:14:11 dartnative: journey activity × 3
+journey activity 1: attempt 1 failed, retrying: results/2026-12-04/round-1/dartnative/activity-1/journey.trace: xctrace stopped recording during the journey
+journey activity activity-1: 198 requests, 5705097 bytes
+Traceback (most recent call last):
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 251, in <module>
+    main()
+    ~~~~^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 247, in main
+    {"size": cmd_size, "prepare": cmd_prepare, "launch": cmd_launch, "journey": cmd_journey}[a.cmd](a)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 158, in cmd_journey
+    journey_trial(a, out / f"{a.instrument}-{n}")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 210, in journey_trial
+    recorder.wait(timeout=600)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1278, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 2075, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['xcrun', 'xctrace', 'record', '--device', '<device-udid>', '--template', 'Activity Monitor', '--instrument', 'os_log', '--all-processes', '--output', PosixPath('results/2026-12-04/round-1/dartnative/activity-2/journey.trace')]' timed out after 600 seconds
+Traceback (most recent call last):
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 100, in main
+    bench("journey", *common, "--instrument", inst, "--out", dest, "--runs", a.journey_runs)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 37, in bench
+    subprocess.run([sys.executable, str(ROOT / "tools" / "bench.py"), *map(str, args)], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/opt/homebrew/opt/python@3.14/bin/python3.14', '/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py', 'journey', '--bundle-id', 'dev.whiskerrs.shopbench.dartnative', '--udid', '<device-udid>', '--api', 'http://192.168.11.43:8787/api', '--instrument', 'activity', '--out', 'results/2026-12-04/round-1/dartnative', '--runs', '3']' returned non-zero exit status 1.
