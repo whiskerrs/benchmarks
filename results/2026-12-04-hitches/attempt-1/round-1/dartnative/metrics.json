@@ -1,0 +1,71 @@
+{
+  "launch": [],
+  "activity": [],
+  "hitches": [
+    {
+      "F1_ms_per_s": 0.11574673318479649,
+      "F2_count": 1,
+      "F3_ms_per_s": 3.4650340992963793,
+      "hitches_total": 5,
+      "phase_s": {
+        "launch": 2.884022,
+        "scroll-home": 34.639990542,
+        "scroll-collection-1": 109.346794583,
+        "product-0": 6.337253334,
+        "product-1": 6.537989792,
+        "product-2": 6.372908
+      },
+      "N1_requests": 90,
+      "N1_bytes": 3797998
+    },
+    {
+      "F1_ms_per_s": 0.23141736176653294,
+      "F2_count": 1,
+      "F3_ms_per_s": 0.8681419831856141,
+      "hitches_total": 4,
+      "phase_s": {
+        "launch": 3.7815735,
+        "scroll-home": 34.476360208,
+        "scroll-collection-1": 109.995116542,
+        "product-0": 6.280461416,
+        "product-1": 6.527608125,
+        "product-2": 6.428510792
+      },
+      "N1_requests": 9,
+      "N1_bytes": 70569
+    }
+  ],
+  "power": [],
+  "summary": {
+    "L1_ms": null,
+    "L2_ms": null,
+    "M1_mb": null,
+    "M2_mb": null,
+    "M3_mb": null,
+    "C1_s": null,
+    "C2_avg_pct": null,
+    "C2_peak_pct": null,
+    "N1_requests": null,
+    "N1_bytes": null,
+    "F1_ms_per_s": {
+      "median": 0.17358204747566472,
+      "q1": 0.08682907603936238,
+      "q3": 0.26033501891196703,
+      "n": 2
+    },
+    "F2_count": {
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "n": 2
+    },
+    "F3_ms_per_s": {
+      "median": 2.166588041240997,
+      "q1": 0.21891895415792284,
+      "q3": 4.114257128324071,
+      "n": 2
+    },
+    "E1_pct_per_hour": null,
+    "S2_app_bytes": 12717624
+  }
+}

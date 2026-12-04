@@ -1,0 +1,56 @@
+10:51:41 dartnative: journey activity x 2 (round 1, journeys 2 and 3, resumed)
+journey activity activity-1: 44 requests, 754366 bytes
+journey activity activity-2: 31 requests, 211887 bytes
+11:26:11 dartnative: extracting
+11:31:31 dartnative: done
+11:31:33 round 2: dartnative
+{"app": "/Users/itome/shopbench-runs/dartnative/build/ios-device/Build/Products/Release-iphoneos/Runner.app", "app_bytes": 12717624}
+prepared dev.whiskerrs.shopbench.dartnative
+11:31:56 dartnative: settling 180 s
+11:34:56 dartnative: launch × 10
+launch 0/10: launch-warmup.trace
+launch 1/10: launch-1.trace
+launch 2/10: launch-2.trace
+launch 3/10: launch-3.trace
+launch 4/10: launch-4.trace
+launch 5/10: launch-5.trace
+launch 6/10: launch-6.trace
+launch 7: attempt 1 failed, retrying: xcrun xctrace record --device <device-udid> --template App Launch --instrument os_log --time-limit 10s --env SHOP_API_URL=http://192.168.11.43:8787/api --output results/2026-12-04/round-2/
+launch 7: attempt 2 failed, retrying: xcrun xctrace record --device <device-udid> --template App Launch --instrument os_log --time-limit 10s --env SHOP_API_URL=http://192.168.11.43:8787/api --output results/2026-12-04/round-2/
+Traceback (most recent call last):
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 251, in <module>
+    main()
+    ~~~~^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 247, in main
+    {"size": cmd_size, "prepare": cmd_prepare, "launch": cmd_launch, "journey": cmd_journey}[a.cmd](a)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 85, in cmd_launch
+    run(
+    ~~~^
+        [
+        ^
+    ...<10 lines>...
+        log=trace.with_suffix(".log"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py", line 40, in run
+    raise RuntimeError(f"{' '.join(map(str, cmd))} failed ({r.returncode}):\n{r.stderr[-2000:]}")
+RuntimeError: xcrun xctrace record --device <device-udid> --template App Launch --instrument os_log --time-limit 10s --env SHOP_API_URL=http://192.168.11.43:8787/api --output results/2026-12-04/round-2/dartnative/launch-7.trace --launch -- dev.whiskerrs.shopbench.dartnative failed (13):
+Timed out waiting for device to boot: <device-name> (27.2.1)
+
+Traceback (most recent call last):
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 97, in main
+    bench("launch", *common, "--out", dest, "--runs", a.launch_runs)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/measure.py", line 37, in bench
+    subprocess.run([sys.executable, str(ROOT / "tools" / "bench.py"), *map(str, args)], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/opt/homebrew/opt/python@3.14/bin/python3.14', '/Users/itome/Projects/github.com/whiskerrs/benchmarks/tools/bench.py', 'launch', '--bundle-id', 'dev.whiskerrs.shopbench.dartnative', '--udid', '<device-udid>', '--api', 'http://192.168.11.43:8787/api', '--out', 'results/2026-12-04/round-2/dartnative', '--runs', '10']' returned non-zero exit status 1.
+driver exit 1

@@ -1,0 +1,23 @@
+11:46:45 round 2: dartnative
+{"app": "/Users/itome/shopbench-runs/dartnative/build/ios-device/Build/Products/Release-iphoneos/Runner.app", "app_bytes": 12717624}
+prepared dev.whiskerrs.shopbench.dartnative
+11:47:27 dartnative: settling 180 s
+11:50:27 dartnative: launch × 10
+launch 0/10: launch-warmup.trace
+launch 1/10: launch-1.trace
+launch 2/10: launch-2.trace
+launch 3/10: launch-3.trace
+launch 4/10: launch-4.trace
+launch 5/10: launch-5.trace
+launch 6/10: launch-6.trace
+launch 7/10: launch-7.trace
+launch 8/10: launch-8.trace
+launch 9/10: launch-9.trace
+launch 10/10: launch-10.trace
+12:04:55 dartnative: journey activity × 3
+journey activity activity-1: 198 requests, 5705097 bytes
+journey activity activity-2: 31 requests, 211887 bytes
+journey activity activity-3: 31 requests, 211887 bytes
+12:59:57 dartnative: extracting
+13:03:53 dartnative: done
+driver exit 0
